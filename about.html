@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us • Car Sale Company</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">CS</div>
+      <div>Car Sale Company</div>
+    </div>
+    <nav class="menu">
+      <a href="home.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="about" aria-labelledby="about-title">
+    <div class="container about">
+      <div class="box">
+        <h2 id="about-title" class="section-title">About us</h2>
+        <p>Car Sale Company has served drivers since 2010. We focus on reliable vehicles, transparent history, and helpful financing. Our mission is to match each buyer with the right car at a fair price.</p>
+        <p>Visit our showroom or call for a test drive. Trade-ins are welcome and each unit receives a full inspection before listing.</p>
+      </div>
+      <div class="box">
+        <h3 style="margin-top:0">Contact details</h3>
+        <p><strong>Phone</strong> +94 77 123 4567</p>
+        <p><strong>Email</strong> sales@carsale.example</p>
+        <p><strong>Address</strong> 123 Galle Road, Colombo</p>
+        <p><strong>Hours</strong> Mon to Sat 9.00 to 18.00</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© <span id="y"></span> Car Sale Company. All rights reserved.</div>
+</footer>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  // Mark active link by URL
+  const path = location.pathname.split('/').pop();
+  document.querySelectorAll('.menu a').forEach(a=>{
+    if(a.getAttribute('href')===path){a.classList.add('active');}
+  });
+</script>
+
+</body>
+</html>

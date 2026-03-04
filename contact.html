@@ -1,0 +1,90 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us • Car Sale Company</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">CS</div>
+      <div>Car Sale Company</div>
+    </div>
+    <nav class="menu">
+      <a href="home.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container contact-wrap">
+      <div class="panel">
+        <h2 id="contact-title" class="section-title">Contact us</h2>
+        <p><strong>WordPress Contact Form 7:</strong> replace the id and title with your form.</p>
+        <pre style="background:#0f1620;border:1px solid #2a3a4f;padding:10px;border-radius:8px;overflow:auto;margin-top:6px">[contact-form-7 id="123" title="Sales Enquiry"]</pre>
+        <form action="submit_enquiry.php" method="post" novalidate>
+          <div class="row">
+            <div>
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="+94 7X XXX XXXX" />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="model">Interested model</label>
+              <input id="model" name="model" type="text" placeholder="e.g., Honda Fit 2020" />
+            </div>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us what you are looking for"></textarea>
+          </div>
+          <div class="submit">
+            <button class="btn primary" type="submit">Send enquiry</button>
+          </div>
+        </form>
+      </div>
+      <div class="panel">
+        <h3 style="margin-top:0">Showroom location</h3>
+        <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;border:1px solid #1f2a39">
+          <iframe
+            title="Google Map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63315.96092382161!2d79.821185!3d6.927078!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25960b8e12d8f%3A0xa0f6c2be7b6a!2sColombo!5e0!3m2!1sen!2slk!4v1690000000000"
+            width="600" height="450" style="border:0;position:absolute;top:0;left:0;width:100%;height:100%"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <p style="color:var(--sub);margin-top:10px">Replace the embed with your exact address from Google Maps.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© <span id="y"></span> Car Sale Company. All rights reserved.</div>
+</footer>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  // Mark active link by URL
+  const path = location.pathname.split('/').pop();
+  document.querySelectorAll('.menu a').forEach(a=>{
+    if(a.getAttribute('href')===path){a.classList.add('active');}
+  });
+</script>
+
+</body>
+</html>
